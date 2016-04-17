@@ -1,6 +1,10 @@
 Notes on the current state:
 
-* We CAN'T launch the Sphero's discovery mode and the connect to the muse directly. We need to first discover 
+* We CAN'T launch the Sphero's discovery mode and the connect to the muse directly. We need to first discover the Spheros and connect to them, and only then connect to the headband. Otherwise the bluetooth adapter goes bananas. 
+
+* We can probably connect to two different spheros lanunching the discovery mode after we have connected to one sphero, but we need to test this. 
+
+* Muse has launched a new version of the sdk but we MUST stick to the previous version as we are using experimental features that got eliminated. It might also be a bad idea updating the muse firmware, so avoid opening the official muse app. 
 
 TODO:
 
@@ -10,5 +14,12 @@ TODO:
 * Smooth how the sphero moves around:
   Calibrate and smooth how the sphero moves when connected to the Muse.
 
+* Sphero calibration:
+  Currently the sphero shows its tail for two seconds once its connected, we need to be able to calibrate it properly. 
+
+* Colour mapping
+  Utility class to map the concentration level (a value from 0. to 1.) to a colour. See the  [rainbow colour map](http://rin.io/wp-content/uploads/2013/04/rainbow1.png), although it has many criticisms, so we could implement something else, [see this](https://eagereyes.org/basics/rainbow-color-map).
+
 * Concentration level:
-  Make a two 
+  Make a two phase concentration detection, first based on the alpha power for a short time and then mix this with the concentration reading from the headband.
+
