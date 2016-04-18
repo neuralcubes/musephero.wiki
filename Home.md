@@ -22,8 +22,11 @@ TODO:
 * Colour mapping
   Utility class to map the concentration level (a value from 0. to 1.) to a colour. See the  [rainbow colour map](http://rin.io/wp-content/uploads/2013/04/rainbow1.png), although it has many criticisms, so we could implement something else, [see this](https://eagereyes.org/basics/rainbow-color-map). I discovered this  [navigable class ](https://docs.oracle.com/javase/7/docs/api/java/util/NavigableMap.html) that might be handy for this. 
 
+* Keep score by adding up the concentration values during the game. 
+
 * Concentration level:
   Make a two phase concentration detection, first based on the alpha power for a short time and then mix this with the concentration reading from the headband.
+
 
 * Test one handheld with two spheros and two muses!
 
