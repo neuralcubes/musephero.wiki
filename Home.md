@@ -24,9 +24,10 @@ TODO:
 
 * Keep score by adding up the concentration values during the game. 
 
+* Have a instant feedback score as well as the overall game.
+
 * Concentration level:
   Make a two phase concentration detection, first based on the alpha power for a short time and then mix this with the concentration reading from the headband.
 
 
 * Test one handheld with two spheros and two muses!
-
