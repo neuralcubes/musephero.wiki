@@ -8,9 +8,6 @@ Notes on the current state:
 
 TODO:
 
-* Panic Button:
-  A big red button that stops the spheros in case they go nuts. (DONE?)
-
 * Smooth how the sphero moves around:
   Calibrate and smooth how the sphero moves when connected to the Muse.
 
